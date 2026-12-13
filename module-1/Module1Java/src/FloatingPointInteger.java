@@ -3,7 +3,7 @@
  * Name: Sebastian
  * Date: December 6, 2026
  * Assignment: Module 1 Integer vs. Floating-Point Numbers
- *
+ * GitHub Repository: https://github.com/sebguy-coder/csd-320
  * Demonstrate the difference between integer and
  * floating-point calculations in Java.
  *
